@@ -1,4 +1,5 @@
 The ideas of cool hairstyles and haircuts for girls are endless: from elegant asymmetrical hairstyles to elegant bobs, and from crazy voluminous hairstyles to elegant upgrades. There are exciting hairstyle options for any length of hair, including short hair. Here’s an overview of trendy girls hairstyles and 2020 hairstyles. They don’t just look stylish, most of them are easy to recreate at home. [Read this article](https://asianfriendly.com/blog/) for information on trending hairstyles.
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXo9rehvlLomQTjZ3T7uEl1sjK2ALF6FHNpA&usqp=CAU)
 
 ### Pompadour with short sides
